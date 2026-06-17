@@ -1,17 +1,23 @@
-<h1 align="center">Hi 👋, I'm Shamal Ashinsana</h1>
+<h1 align="center">Hi 👋, I'm Ashinsana</h1>
 <h3 align="center">A passionate Full-stack developer from Sri Lanka!</h3>
 
 <p align="center"> <img src="https://komarev.com/ghpvc/?username=ashin44-e&label=Profile%20views&color=0e75b6&style=flat" alt="ashin44-e" /> </p>
 
 <hr>
+I am a Software Engineering undergraduate with a strong interest in Full Stack Web Development.
+I enthusiastic about building real-world web applications, improving my problem solving skills, and learning modern technologies.
+<br/>
+<br/>
 
-- 🌱 I’m currently learning React.js (Next.js)
+- 🎓 Software Engineering Undergraduate at SLIIT
+- 🔭 Currently working on university and personal web development projects
+- 🌱 Learning Spring Boot, React, Node.js, and Full Stack Development
+- 💻 Interested in Java, Web Development, Databases, and Backend Development
+- 💬 Ask me about Java, C++, MySQL, JSP/Servlets, and Web Development
 
-<h4 align="left">Connect with me:</h4>
-<p align="left">
-</p>
+<hr>
 
-<h4 align="left">Languages and Tools:</h4>
+<h3 align="left">🛠️ Tech Stack:</h3>
 
 #### 🚀 Programming Languages
 <p align="left">
