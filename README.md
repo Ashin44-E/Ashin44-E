@@ -84,8 +84,6 @@ I enthusiastic about building real-world web applications, improving my problem 
 </p>
 
 <hr>
-<br/>
-
 
 <h3>📊 GitHub Analytics</h3>
 
