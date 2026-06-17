@@ -4,7 +4,7 @@
 <p align="center"> <img src="https://komarev.com/ghpvc/?username=ashin44-e&label=Profile%20views&color=0e75b6&style=flat" alt="ashin44-e" /> </p>
 ___
 
-- 🌱 I’m currently learning **Information Technology**
+- 🌱 I’m currently learning React.js (Next.js)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
