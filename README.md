@@ -15,6 +15,19 @@ I enthusiastic about building real-world web applications, improving my problem 
 - 💻 Interested in Java, Web Development, Databases, and Backend Development
 - 💬 Ask me about Java, C++, MySQL, JSP/Servlets, and Web Development
 
+
+<h3 align="left">📫 Contact Me</h3>
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/shamal-ashinsana/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+
+  <a href="mailto:ashinsana899@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+  </a>
+</p>
+
 <hr>
 
 <h3 align="left">🛠️ Tech Stack</h3>
